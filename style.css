@@ -328,7 +328,7 @@ em { font-style: italic; color: var(--teal); }
 .hero__headline {
   color: #F2EDE2;
   margin-bottom: 32px;
-  max-width: 14ch;
+  max-width: 16ch;
 }
 .hero__headline em { color: var(--gold); font-style: italic; }
 
@@ -1229,6 +1229,7 @@ input:focus, textarea:focus {
   .hero { padding: 56px 0 72px; }
   .hero__meta { margin-bottom: 48px; }
   .hero__actions { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .hero__actions .btn { white-space: normal; text-align: center; }
   .services, .pricing { padding: 80px 0; }
   .pricing__head { margin-bottom: 36px; padding-bottom: 20px; }
   .pricing__head h2 { max-width: none; }
